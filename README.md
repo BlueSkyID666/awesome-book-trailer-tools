@@ -96,6 +96,7 @@ Always check the license terms for commercial and social use.
 - [Awesome Lists for Writers and Self-Publishers](https://github.com/grades2018/awesome-lists-for-writers) - Hub of curated lists for writing, editing, publishing, and marketing books.
 - [Awesome KDP AI Tools](https://github.com/grades2018/awesome-kdp-ai-tools) - AI writing, editing, formatting, and cover tools for Amazon KDP authors.
 - [Awesome Romance AI Writers](https://github.com/grades2018/awesome-romance-ai-writers) - AI tools for romance novelists, a genre where BookTok trailers matter a lot.
+- [Awesome Lead Magnet Ebooks](https://github.com/grades2018/awesome-lead-magnet-ebooks) - Planning, writing, designing, and delivering ebooks that grow an email list.
 - [Awesome Video](https://github.com/krzemienski/awesome-video) - Streaming video tools, frameworks, and learning resources.
 
 ## Contributing
